@@ -13,6 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wideo dla lekarzy: Kompletny przewodnik po budowaniu marki w social media | Doktor Rolka</title>
+    <link rel="canonical" href="https://www.doktorrolka.pl/blog/wideo-dla-lekarzy.html">
     <meta name="description"
         content="Jak lekarz może skutecznie wykorzystać wideo do budowania zaufania pacjentów? 5 formatów, sprzęt, budżet i praktyczne wskazówki.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -451,6 +452,16 @@
         </div>
         <p>© 2026 Doktor Rolka. Wszystkie prawa zastrzeżone.</p>
     </footer>
+    <!-- Pomiar kontaktu (GA4) -->
+    <script>
+        document.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+            if (a) gtag('event', 'klik_telefon');
+        });
+        document.addEventListener('submit', function (e) {
+            if (e.target.matches('form[action*="formsubmit.co"]')) gtag('event', 'wyslanie_formularza');
+        });
+    </script>
 </body>
 
 </html>

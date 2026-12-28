@@ -14,6 +14,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wideo dla lekarzy: Jak zamienić wiedzę w zaufanie pacjentów. Case Study - Dr. Ozimek i GrasCare | Doktor
         Rolka</title>
+    <link rel="canonical" href="https://www.doktorrolka.pl/blog/ekspert-wideo-case-study.html">
     <meta name="description"
         content="Case study współpracy z Kliniką Parazytologii GrasCare. Jak za pomocą profesjonalnego wideo zamienić specjalistyczną wiedzę lekarza w silną obecność w sieci.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -560,6 +561,16 @@
         </div>
         <p>© 2026 Doktor Rolka. Wszystkie prawa zastrzeżone.</p>
     </footer>
+    <!-- Pomiar kontaktu (GA4) -->
+    <script>
+        document.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+            if (a) gtag('event', 'klik_telefon');
+        });
+        document.addEventListener('submit', function (e) {
+            if (e.target.matches('form[action*="formsubmit.co"]')) gtag('event', 'wyslanie_formularza');
+        });
+    </script>
 </body>
 
 </html>

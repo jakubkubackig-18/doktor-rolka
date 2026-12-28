@@ -12,6 +12,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edukacja czy reklama? Granica aktywności lekarza w social media | Doktor Rolka</title>
+    <link rel="canonical" href="https://www.doktorrolka.pl/blog/edukacja-czy-reklama.html">
     <meta name="description" content="Jak lekarz może legalnie budować markę osobistą w social media? Poznaj różnicę między reklamą a edukacją, orzecznictwo sądowe i praktyczne wskazówki.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -489,5 +490,15 @@
         </div>
         <p>© 2026 Doktor Rolka. Wszystkie prawa zastrzeżone.</p>
     </footer>
+    <!-- Pomiar kontaktu (GA4) -->
+    <script>
+        document.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+            if (a) gtag('event', 'klik_telefon');
+        });
+        document.addEventListener('submit', function (e) {
+            if (e.target.matches('form[action*="formsubmit.co"]')) gtag('event', 'wyslanie_formularza');
+        });
+    </script>
 </body>
 </html>

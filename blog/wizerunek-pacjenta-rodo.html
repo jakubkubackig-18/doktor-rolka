@@ -12,6 +12,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wizerunek pacjenta w wideo. Jak legalnie publikować efekty leczenia? | Doktor Rolka</title>
+    <link rel="canonical" href="https://www.doktorrolka.pl/blog/wizerunek-pacjenta-rodo.html">
     <meta name="description" content="Jak legalnie publikować zdjęcia i wideo przed/po zabiegu? RODO, zgoda pacjenta, anonimizacja — kompletny przewodnik prawny dla lekarzy.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -642,5 +643,15 @@
         </div>
         <p>© 2026 Doktor Rolka. Wszystkie prawa zastrzeżone.</p>
     </footer>
+    <!-- Pomiar kontaktu (GA4) -->
+    <script>
+        document.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+            if (a) gtag('event', 'klik_telefon');
+        });
+        document.addEventListener('submit', function (e) {
+            if (e.target.matches('form[action*="formsubmit.co"]')) gtag('event', 'wyslanie_formularza');
+        });
+    </script>
 </body>
 </html>
